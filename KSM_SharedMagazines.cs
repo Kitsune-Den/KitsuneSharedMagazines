@@ -89,7 +89,7 @@ public class KSM_MagazineReadPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneSharedMagazines] read check failed: " + ex);
+            KLog.Error("[KitsuneSharedMagazines] read check failed: " + ex);
         }
     }
 
@@ -104,7 +104,7 @@ public class KSM_MagazineReadPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneSharedMagazines] sharing a read failed: " + ex);
+            KLog.Error("[KitsuneSharedMagazines] sharing a read failed: " + ex);
         }
     }
 }
@@ -130,7 +130,7 @@ public class KSM_BookReadHeldPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneSharedMagazines] book check failed: " + ex);
+            KLog.Error("[KitsuneSharedMagazines] book check failed: " + ex);
         }
     }
 
@@ -143,7 +143,7 @@ public class KSM_BookReadHeldPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneSharedMagazines] sharing a book failed: " + ex);
+            KLog.Error("[KitsuneSharedMagazines] sharing a book failed: " + ex);
         }
     }
 }
@@ -162,7 +162,7 @@ public class KSM_BookReadInstantPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneSharedMagazines] book check failed: " + ex);
+            KLog.Error("[KitsuneSharedMagazines] book check failed: " + ex);
         }
     }
 
@@ -175,7 +175,7 @@ public class KSM_BookReadInstantPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneSharedMagazines] sharing a book failed: " + ex);
+            KLog.Error("[KitsuneSharedMagazines] sharing a book failed: " + ex);
         }
     }
 }
@@ -195,7 +195,7 @@ public class KSM_SeriesBonusLoginPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneSharedMagazines] series bonus check failed: " + ex);
+            KLog.Error("[KitsuneSharedMagazines] series bonus check failed: " + ex);
         }
     }
 }
@@ -221,7 +221,7 @@ public class KSM_ServerInboxPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneSharedMagazines] handling a read report failed: " + ex);
+            KLog.Error("[KitsuneSharedMagazines] handling a read report failed: " + ex);
         }
         return false;
     }
@@ -248,7 +248,7 @@ public class KSM_ClientInboxPatch
         }
         catch (Exception ex)
         {
-            Log.Error("[KitsuneSharedMagazines] applying a shared magazine failed: " + ex);
+            KLog.Error("[KitsuneSharedMagazines] applying a shared magazine failed: " + ex);
         }
         return false;
     }
